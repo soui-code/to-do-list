@@ -1,0 +1,16 @@
+body { font-family: 'Inter', sans-serif; background: #FDFDFD; color: #333; }
+.container { max-width: 600px; margin: 50px auto; padding: 20px; background: white; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+h1 { font-family: 'Poppins', sans-serif; color: #FF6B35; text-align: center; font-size: 2.8rem; }
+.subtitle { text-align: center; color: #00D4FF; margin-bottom: 30px; }
+.add-form { display: flex; gap: 10px; margin-bottom: 30px; }
+input[type="text"] { flex: 1; padding: 12px; border: 2px solid #00D4FF; border-radius: 12px; font-size: 1.1rem; }
+.btn.primary { background: #FF6B35; color: white; border: none; padding: 12px 24px; border-radius: 50px; cursor: pointer; transition: all 0.3s; }
+.btn.primary:hover { transform: scale(1.05); background: #FF7A48; }
+.task-list { list-style: none; }
+.task-list li { display: flex; align-items: center; padding: 15px; margin: 10px 0; background: #F8F9FA; border-radius: 12px; transition: all 0.3s; }
+.task-list li.done { background: #E0FFD6; text-decoration: line-through; color: #888; }
+.task-list li input[type="checkbox"] { margin-right: 15px; transform: scale(1.5); cursor: pointer; }
+.task-list li span { flex: 1; text-align: left; }
+.delete { color: #FF6B35; font-size: 1.8rem; text-decoration: none; margin-left: 10px; cursor: pointer; }
+.delete:hover { color: #FF0000; }
+.counter { text-align: center; font-size: 1.2rem; margin-top: 20px; font-weight: bold; color: #00D4FF; }
